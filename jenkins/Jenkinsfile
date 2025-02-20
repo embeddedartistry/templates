@@ -42,7 +42,7 @@ pipeline
       openTasks(defaultEncoding: '', excludePattern: 'lib/external/**, os/**, build/gen/**, build/examples/**', healthy: '', high: 'FIXME, FIX', ignoreCase: true, low: '', normal: 'TODO', pattern: '**/*.c, **/*.h, **/*.cpp, **/*.hpp, *.lua **/*.sh', unHealthy: '')
 
       // Report Status
-      slackNotify(currentBuild.currentResult)
+      // slackNotify(currentBuild.currentResult)
     }
     failure
     {

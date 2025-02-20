@@ -22,7 +22,7 @@ pipeline
   {
     always
     {
-      slackNotify(currentBuild.currentResult)
+      // slackNotify(currentBuild.currentResult)
     }
   }
 }
